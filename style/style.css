@@ -2,6 +2,149 @@
 
 :root {
   line-height: 1.5;
+  --bg-primary: #f5f7fe;
+  --bg-secondary: #4b49ac;
+  --bg-card-form: #fffefe;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-ExtraBoldItalic.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-ExtraBoldItalic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-ExtraLight.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-ExtraLight.woff") format("woff");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-ExtraLightItalic.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-ExtraLightItalic.woff") format("woff");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-Italic.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-Italic.woff") format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-Light.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-LightItalic.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-LightItalic.woff") format("woff");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-Regular.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-SemiBold.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-SemiBoldItalic.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-SemiBoldItalic.woff") format("woff");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("/fonts/nunito/Nunito-Black.woff2") format("woff2"),
+    url("/fonts/nunito/Nunito-Black.woff") format("woff");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("Nunito-BlackItalic.woff2") format("woff2"),
+    url("Nunito-BlackItalic.woff") format("woff");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("Nunito-Bold.woff2") format("woff2"),
+    url("Nunito-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("Nunito-BoldItalic.woff2") format("woff2"),
+    url("Nunito-BoldItalic.woff") format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito";
+  src:
+    url("Nunito-ExtraBold.woff2") format("woff2"),
+    url("Nunito-ExtraBold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
 }
 
 h1,
@@ -22,6 +165,10 @@ ul[role="list"] {
   padding-inline: 0;
 }
 
+body {
+  font-family: "Nunito";
+}
+
 h1,
 h2,
 h3,
@@ -36,9 +183,45 @@ img {
   max-inline-size: 100%;
 }
 
-aside > .logo-container {
+aside {
   position: relative;
-  background-color: rebeccapurple;
-  width: 538;
-  height: 1024;
+}
+
+aside > .container-logo-fakultas {
+  position: relative;
+
+  background-color: var(--bg-secondary);
+  width: 538px;
+  height: 1024px;
+}
+aside > .container-logo-fakultas > .logo-container-fakultas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+/* TITLE */
+header p {
+  font-size: 1.5rem;
+  font-family: inherit;
+  font-weight: 300;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-family: inherit;
+  font-weight: 800;
+}
+
+body > header {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  margin-left: 400px;
+}
+
+body header p + div {
+  display: flex;
 }
