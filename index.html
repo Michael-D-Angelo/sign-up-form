@@ -1,10 +1,113 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
   <head>
     <link rel="stylesheet" href="style/style.css" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>SIAMFEB</title>
   </head>
-  <body></body>
+  <body>
+    <header>
+      <img src="https://picsum.photos/50/50" alt="Logo universitas kadiri" />
+      <p>Selamat datang di</p>
+      <h1>Sistem Informasi Akademik Mahasiswa Fakultas Ekonomi dan Bisnis</h1>
+    </header>
+    <main id="container">
+      <div class="form-card">
+        <header>
+          <h3>Data diri</h3>
+          <h4>Lengkapi data berikut untuk melanjutkan</h4>
+        </header>
+        <form action="#">
+          <div class="form-group">
+            <label for="nama-depan">Nama depan</label>
+            <div class="input-group">
+              <input
+                type="text"
+                name="nama_depan"
+                id="nama-depan"
+                placeholder="Ronaldi Maekel"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="nama-belakang">Nama belakang</label>
+            <div class="input-group">
+              <input
+                type="text"
+                name="nama_belakang"
+                id="nama-belakang"
+                placeholder="Bang"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <div class="input-group">
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="nama@email.com"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="no-hp">No HP</label>
+            <div class="input-group">
+              <input
+                type="tel"
+                name="no_hp"
+                id="no-hp"
+                placeholder="081234567890"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="pwd">Password</label>
+            <div class="input-group">
+              <input
+                type="password"
+                name="pwd"
+                id="pwd"
+                placeholder="Password"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="pwd-konfirmasi">Konfirmasi Password</label>
+            <div class="input-group">
+              <input
+                type="password"
+                name="pwd_konfirmasi"
+                id="pwd-konfirmasi"
+                placeholder="081234567890"
+                required
+              />
+            </div>
+          </div>
+        </form>
+      </div>
+      <button type="submit">Buat akun</button>
+      <p>
+        Sudah punya akun?
+        <a href="#" target="_blank" rel="noopener noreferrer">Masuk</a>
+      </p>
+    </main>
+    <aside>
+      <div class="container-logo-fakultas">
+        <div class="logo-container-fakultas">
+          <img
+            src="https://picsum.photos/500/500"
+            alt="logo universitas kadiri fakultas ekonomi dan bisnis"
+          />
+        </div>
+      </div>
+    </aside>
+  </body>
 </html>
